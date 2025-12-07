@@ -6,55 +6,89 @@
     <title>Portfólio Escolar - Calebe</title>
 
     <style>
-        body {
+        * {
             margin: 0;
             padding: 0;
-            background: #f4f4f4;
+            box-sizing: border-box;
+        }
+
+        body {
             font-family: Arial, sans-serif;
+            color: white;
+
+            /* FOTO DE FUNDO */
+            background: url('https://i.ibb.co/2VSGhQ1/48954f88-32fe-499c-bf6b-97fcceae95a3.jpg') no-repeat center center fixed;
+            background-size: cover;
+            position: relative;
+        }
+
+        /* Camada escura para leitura do texto */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(2px);
+            z-index: 0;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 850px;
+            margin: 60px auto;
+            background: rgba(0, 0, 0, 0.55);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
         }
 
         header {
-            background: #1a73e8;
-            color: #fff;
-            padding: 40px 20px;
             text-align: center;
+            margin-bottom: 25px;
         }
 
         header h1 {
-            margin: 0;
             font-size: 2.4rem;
+            margin-bottom: 5px;
         }
 
-        section {
-            max-width: 850px;
-            margin: 40px auto;
-            background: #fff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            font-size: 1.1rem;
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+        }
+
+        p {
+            margin-bottom: 18px;
             line-height: 1.7;
+            font-size: 1.1rem;
         }
 
         footer {
             text-align: center;
-            padding: 20px;
-            background: #1a73e8;
-            color: #fff;
+            color: #eee;
             margin-top: 40px;
+            padding: 20px;
+            font-size: 0.95rem;
         }
     </style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Portfólio - Calebe</h1>
-        <p>Aluno da turma 2° DS2 · ECIT Dr. Elpídio de Almeida</p>
-    </header>
+    <div class="container">
+        <header>
+            <h1>Portfólio - Calebe</h1>
+            <p>Aluno da turma 2° DS2 · ECIT Dr. Elpídio de Almeida</p>
+        </header>
 
-    <section>
         <h2>Resumo do Ano Letivo de 2025</h2>
+
         <p>
             Me chamo Calebe, sou aluno da Turma 2° DS2 no Ecit Dr. Elpídio de Almeida e nesse ano 
             letivo de 2025 aprendi sobre diversas matérias incluindo Segurança de Dados, Algoritmo 
@@ -67,7 +101,7 @@
             embora não tenha me esforçado o bastante. Desde já agradeço ao professor Ryan, 
             e seguimos para o próximo ano letivo.
         </p>
-    </section>
+    </div>
 
     <footer>
         © 2025 • Portfólio Escolar de Calebe
